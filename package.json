@@ -1,0 +1,17 @@
+{
+  "name": "video-downloader-core",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Standalone Video Downloader Project",
+  "scripts": {
+    "start": "serve .",
+    "build": "tsc",
+    "disconnect": "node scripts/disconnect.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.3.3",
+    "@types/react": "^18.2.61",
+    "@types/react-dom": "^18.2.19"
+  }
+}
